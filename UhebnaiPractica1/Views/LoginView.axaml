@@ -1,0 +1,48 @@
+﻿
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:vm="using:UhebnaiPractica1.ViewModels"
+             mc:Ignorable="d"
+             x:Class="UhebnaiPractica1.Views.LoginView"
+             x:DataType="vm:LoginViewModel"
+             d:DesignWidth="800"
+             d:DesignHeight="450">
+
+    <StackPanel HorizontalAlignment="Center"
+                VerticalAlignment="Center"
+                Spacing="8">
+
+        <TextBox
+            Width="200"
+            Text="{Binding LoginPage}"
+            Watermark="Введите логин"/>
+
+        <TextBox
+            Width="200"
+            Text="{Binding PasswordPage}"
+            PasswordChar="*"
+            Watermark="Введите пароль"/>
+
+        <Button Width="150"
+                Command="{Binding LoginCommand}"
+                HorizontalAlignment="Center">
+            <TextBlock Text="Войти"/>
+        </Button>
+
+        <!-- Кнопка регистрации -->
+        <Button Width="150"
+                Command="{Binding NavigateRegistrationCommand}"
+                HorizontalAlignment="Center">
+            <TextBlock Text="Зарегистрироваться"/>
+        </Button>
+
+        <TextBlock Text="{Binding ErrorMessage}"
+                   Foreground="Red"
+                   HorizontalAlignment="Center"/>
+
+    </StackPanel>
+
+</UserControl>
+

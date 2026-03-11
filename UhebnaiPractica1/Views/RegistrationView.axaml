@@ -1,0 +1,78 @@
+﻿
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="using:UhebnaiPractica1.ViewModels"
+             x:Class="UhebnaiPractica1.Views.RegistrationView"
+             x:DataType="vm:RegistrationViewModel">
+
+    <StackPanel HorizontalAlignment="Center"
+                VerticalAlignment="Center"
+                Spacing="8">
+
+        <TextBox Width="200"
+                 Text="{Binding LoginPage}"
+                 Watermark="Введите email"/>
+
+        <TextBox Width="200"
+                 Text="{Binding PasswordPage}"
+                 PasswordChar="*"
+                 Watermark="Введите пароль"/>
+
+        <Button Width="220"
+                Command="{Binding GetEmailCodeCommand}">
+            <TextBlock Text="Получить код подтверждения"/>
+        </Button>
+
+        <StackPanel IsVisible="{Binding VisibleEmailCode}" Spacing="6">
+
+            <TextBlock Text="{Binding EmailCodeRandom}"
+                       HorizontalAlignment="Center"/>
+
+            <TextBox Width="200"
+                     Text="{Binding EmailCode}"
+                     Watermark="Введите код"/>
+
+            <Button Width="200"
+                    Command="{Binding GetFranchaizyCodeCommand}">
+                <TextBlock Text="Получить код франчайзи"/>
+            </Button>
+
+        </StackPanel>
+
+        <StackPanel IsVisible="{Binding VisibleFranchaizyCode}" Spacing="6">
+
+            <TextBlock Text="{Binding FranchaizyRandomCode}"
+                       HorizontalAlignment="Center"/>
+
+            <TextBox Width="200"
+                     Text="{Binding FranchaizyCode}"
+                     Watermark="Введите код франчайзи"/>
+
+            <Button Width="200"
+                    Command="{Binding RegistrationCommand}">
+                <TextBlock Text="Зарегистрироваться"/>
+            </Button>
+
+        </StackPanel>
+
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+
+            <TextBlock Text="Есть аккаунт?"/>
+
+            <Button Background="Transparent"
+                    BorderThickness="0"
+                    Command="{Binding NavigateLoginCommand}">
+                <TextBlock Text="Войти"
+                           TextDecorations="Underline"/>
+            </Button>
+
+        </StackPanel>
+
+        <TextBlock Text="{Binding ErrorMessage}"
+                   Foreground="Red"
+                   HorizontalAlignment="Center"/>
+
+    </StackPanel>
+
+</UserControl>
+

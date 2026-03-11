@@ -1,0 +1,189 @@
+﻿<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:vm="using:UhebnaiPractica1.ViewModels"
+             mc:Ignorable="d"
+             x:Class="UhebnaiPractica1.Views.MainView"
+             x:DataType="vm:MainViewModel"
+             d:DesignWidth="800"
+             d:DesignHeight="450">
+  <Grid>
+
+    <!-- Основная сетка -->
+    <Grid.ColumnDefinitions>
+        <ColumnDefinition Width="220"/>
+        <ColumnDefinition Width="*"/>
+    </Grid.ColumnDefinitions>
+
+    <Grid.RowDefinitions>
+        <RowDefinition Height="60"/>
+        <RowDefinition Height="*"/>
+    </Grid.RowDefinitions>
+
+    <!-- Левое меню -->
+    <StackPanel Grid.RowSpan="2"
+                Background="#2D2D2D">
+
+        <TextBlock Text="Навигация"
+                   Foreground="White"
+                   Margin="10"/>
+
+        <Button Content="Главная" Margin="10"/>
+        <Button Content="Монитор ТА" Margin="10"/>
+        <Button Content="Детальные отчеты" Margin="10"/>
+        <Button Content="Учёт ТМЦ" Margin="10"/>
+        <Expander Header="Администрирование"
+                  Margin="10"
+                  Foreground="White">
+
+            <StackPanel Margin="10,5,0,5">
+
+                <Button Content="Торговые автоматы"
+                    Command="{Binding NavigateVendingMachinesCommand}"
+                    Margin="5"/>
+
+                <Button Content="Компании"
+                     Command="{Binding NavigateCompaniesCommand}"/>
+                <Button Content="Пользователи"
+                        Margin="0,5"
+                        HorizontalAlignment="Stretch"/>
+                <Button Content="Модемы"
+                        Margin="0,5"
+                        HorizontalAlignment="Stretch"/>
+                <Button Content="Дополнительные"    
+                        Margin="0,5"
+                        HorizontalAlignment="Stretch"/>
+
+            </StackPanel>
+
+        </Expander>
+
+    </StackPanel>
+
+    <!-- Верхняя панель -->
+<Border Grid.Column="1" Background="#1E1E1E">
+    
+    <Grid Margin="20,0">
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="Auto" />
+        </Grid.ColumnDefinitions>
+
+        <!-- Заголовок -->
+        <TextBlock Text="ООО Торговые Автоматы"
+                   Foreground="White"
+                   FontSize="18"
+                   VerticalAlignment="Center"/>
+
+        <!-- Карточка пользователя -->
+        <Border Grid.Column="1"
+                Background="#2D2D2D"
+                CornerRadius="8"
+                Padding="10"
+                VerticalAlignment="Center">
+
+            <StackPanel Orientation="Horizontal" Spacing="10">
+
+                <!-- Фото -->
+                <Image Width="40"
+                   Height="40"
+                   Stretch="UniformToFill"
+                   Source="{Binding UserImage}"/>
+
+                <!-- ФИО и роль -->
+                <StackPanel>
+
+                    <TextBlock Text="{Binding CurrentUser.FullName}"
+                               Foreground="White"
+                               FontWeight="Bold"/>
+
+                    <TextBlock Text="{Binding CurrentUser.Role.Name}"
+                               Foreground="#AAAAAA"
+                               FontSize="12"/>
+
+                </StackPanel>
+
+            </StackPanel>
+
+        </Border>
+
+    </Grid>
+
+</Border>
+
+    
+
+    <!-- Контент -->
+    <Grid Grid.Column="1" Grid.Row="1" Margin="20">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="120"/>
+            <RowDefinition Height="120"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Эффективность -->
+        <Border Grid.Column="0" Background="#F0F0F0" Margin="10">
+            <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+                <TextBlock Text="Эффективность сети"/>
+                <TextBlock Text="100%" FontSize="28"/>
+            </StackPanel>
+        </Border>
+
+        <!-- Состояние -->
+        <Border Grid.Column="1" Background="#F0F0F0" Margin="10">
+            <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+                <TextBlock Text="Состояние сети"/>
+                <TextBlock Text="Все нормально"/>
+            </StackPanel>
+        </Border>
+
+        <!-- Сводка -->
+        <Border Grid.Column="2" Background="#F0F0F0" Margin="10">
+            <StackPanel Margin="10">
+                <TextBlock Text="Сводка"/>
+                <TextBlock Text="Доход: 22000 ₽"/>
+                <TextBlock Text="Выручка: 18000 ₽"/>
+                <TextBlock Text="Автоматов: 10"/>
+            </StackPanel>
+        </Border>
+
+        <!-- График -->
+        <Border Grid.Row="1" Grid.ColumnSpan="2"
+                Background="#F0F0F0"
+                Margin="10">
+
+            <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+                <TextBlock Text="Динамика продаж"/>
+                <TextBlock Text="(здесь будет график)"/>
+            </StackPanel>
+
+        </Border>
+
+        <!-- Новости -->
+        <Border Grid.Row="1"
+                Grid.Column="2"
+                Background="#F0F0F0"
+                Margin="10">
+
+            <StackPanel Margin="10">
+                <TextBlock Text="Новости"/>
+                <TextBlock Text="Обновление системы"/>
+                <TextBlock Text="Новая версия ПО"/>
+                <TextBlock Text="Добавлены отчеты"/>
+            </StackPanel>
+
+        </Border>
+
+    </Grid>
+
+</Grid>
+</UserControl>

@@ -1,0 +1,410 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|e:\\uhebnaipractica1\\uhebnaipractica1\\uhebnaipractica1\\models\\company.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\models\\company.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|e:\\uhebnaipractica1\\uhebnaipractica1\\uhebnaipractica1\\views\\companiesview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\views\\companiesview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|e:\\uhebnaipractica1\\uhebnaipractica1\\uhebnaipractica1\\viewmodels\\companiesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\viewmodels\\companiesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|e:\\uhebnaipractica1\\uhebnaipractica1\\uhebnaipractica1\\views\\companiesview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\views\\companiesview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|e:\\uhebnaipractica1\\uhebnaipractica1\\uhebnaipractica1\\views\\mainview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\views\\mainview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|e:\\uhebnaipractica1\\uhebnaipractica1\\uhebnaipractica1\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|e:\\uhebnaipractica1\\uhebnaipractica1\\uhebnaipractica1\\models\\vendingmachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\models\\vendingmachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|e:\\uhebnaipractica1\\uhebnaipractica1\\uhebnaipractica1\\viewmodels\\vendingmachinesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\viewmodels\\vendingmachinesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|e:\\uhebnaipractica1\\uhebnaipractica1\\uhebnaipractica1\\app.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\app.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|e:\\uhebnaipractica1\\uhebnaipractica1\\uhebnaipractica1\\views\\vendingmachinesview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\views\\vendingmachinesview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|e:\\uhebnaipractica1\\uhebnaipractica1\\uhebnaipractica1\\views\\vendingmachinesview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\views\\vendingmachinesview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|e:\\uhebnaipractica1\\uhebnaipractica1\\uhebnaipractica1\\viewmodels\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\viewmodels\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|e:\\uhebnaipractica1\\uhebnaipractica1\\uhebnaipractica1\\viewlocator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\viewlocator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|e:\\uhebnaipractica1\\uhebnaipractica1\\uhebnaipractica1\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|e:\\uhebnaipractica1\\uhebnaipractica1\\uhebnaipractica1\\views\\mainview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\views\\mainview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|e:\\uhebnaipractica1\\uhebnaipractica1\\uhebnaipractica1\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|e:\\uhebnaipractica1\\uhebnaipractica1\\uhebnaipractica1\\views\\loginview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\views\\loginview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|e:\\uhebnaipractica1\\uhebnaipractica1\\uhebnaipractica1\\views\\loginview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\views\\loginview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|e:\\uhebnaipractica1\\uhebnaipractica1\\uhebnaipractica1\\viewmodels\\registrationviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\viewmodels\\registrationviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|e:\\uhebnaipractica1\\uhebnaipractica1\\uhebnaipractica1\\views\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\views\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|e:\\uhebnaipractica1\\uhebnaipractica1\\uhebnaipractica1\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|e:\\uhebnaipractica1\\uhebnaipractica1\\uhebnaipractica1\\views\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\views\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|e:\\uhebnaipractica1\\uhebnaipractica1\\uhebnaipractica1\\app.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\app.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CompaniesView.axaml.cs",
+              "DocumentMoniker": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\Views\\CompaniesView.axaml.cs",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\Views\\CompaniesView.axaml.cs",
+              "ToolTip": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\Views\\CompaniesView.axaml.cs",
+              "RelativeToolTip": "UhebnaiPractica1\\Views\\CompaniesView.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T20:11:12.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CompaniesView.axaml",
+              "DocumentMoniker": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\Views\\CompaniesView.axaml",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\Views\\CompaniesView.axaml",
+              "ToolTip": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\Views\\CompaniesView.axaml",
+              "RelativeToolTip": "UhebnaiPractica1\\Views\\CompaniesView.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-11T19:44:05.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CompaniesViewModel.cs",
+              "DocumentMoniker": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\ViewModels\\CompaniesViewModel.cs",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\ViewModels\\CompaniesViewModel.cs",
+              "ToolTip": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\ViewModels\\CompaniesViewModel.cs",
+              "RelativeToolTip": "UhebnaiPractica1\\ViewModels\\CompaniesViewModel.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAowEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T19:42:53.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Company.cs",
+              "DocumentMoniker": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\Models\\Company.cs",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\Models\\Company.cs",
+              "ToolTip": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\Models\\Company.cs",
+              "RelativeToolTip": "UhebnaiPractica1\\Models\\Company.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T19:34:01.391Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "App.axaml",
+              "DocumentMoniker": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\App.axaml",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\App.axaml",
+              "ToolTip": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\App.axaml",
+              "RelativeToolTip": "UhebnaiPractica1\\App.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-11T18:46:59.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ViewLocator.cs",
+              "DocumentMoniker": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\ViewLocator.cs",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\ViewLocator.cs",
+              "ToolTip": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\ViewLocator.cs",
+              "RelativeToolTip": "UhebnaiPractica1\\ViewLocator.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAuwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T17:04:55.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "VendingMachinesView.axaml.cs",
+              "DocumentMoniker": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\Views\\VendingMachinesView.axaml.cs",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\Views\\VendingMachinesView.axaml.cs",
+              "ToolTip": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\Views\\VendingMachinesView.axaml.cs",
+              "RelativeToolTip": "UhebnaiPractica1\\Views\\VendingMachinesView.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T17:01:00.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "VendingMachine.cs",
+              "DocumentMoniker": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\Models\\VendingMachine.cs",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\Models\\VendingMachine.cs",
+              "ToolTip": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\Models\\VendingMachine.cs",
+              "RelativeToolTip": "UhebnaiPractica1\\Models\\VendingMachine.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAAwGMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T16:36:19.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "VendingMachinesView.axaml",
+              "DocumentMoniker": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\Views\\VendingMachinesView.axaml",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\Views\\VendingMachinesView.axaml",
+              "ToolTip": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\Views\\VendingMachinesView.axaml",
+              "RelativeToolTip": "UhebnaiPractica1\\Views\\VendingMachinesView.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-11T16:17:02.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "VendingMachinesViewModel.cs",
+              "DocumentMoniker": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\ViewModels\\VendingMachinesViewModel.cs",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\ViewModels\\VendingMachinesViewModel.cs",
+              "ToolTip": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\ViewModels\\VendingMachinesViewModel.cs",
+              "RelativeToolTip": "UhebnaiPractica1\\ViewModels\\VendingMachinesViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T16:15:33.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LoginView.axaml",
+              "DocumentMoniker": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\Views\\LoginView.axaml",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\Views\\LoginView.axaml",
+              "ToolTip": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\Views\\LoginView.axaml",
+              "RelativeToolTip": "UhebnaiPractica1\\Views\\LoginView.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-11T15:44:48.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoginView.axaml.cs",
+              "DocumentMoniker": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\Views\\LoginView.axaml.cs",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\Views\\LoginView.axaml.cs",
+              "ToolTip": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\Views\\LoginView.axaml.cs",
+              "RelativeToolTip": "UhebnaiPractica1\\Views\\LoginView.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T15:44:46.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ViewModelBase.cs",
+              "DocumentMoniker": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\ViewModels\\ViewModelBase.cs",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\ViewModels\\ViewModelBase.cs",
+              "ToolTip": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\ViewModels\\ViewModelBase.cs",
+              "RelativeToolTip": "UhebnaiPractica1\\ViewModels\\ViewModelBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T15:44:42.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RegistrationViewModel.cs",
+              "DocumentMoniker": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\ViewModels\\RegistrationViewModel.cs",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\ViewModels\\RegistrationViewModel.cs",
+              "ToolTip": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\ViewModels\\RegistrationViewModel.cs",
+              "RelativeToolTip": "UhebnaiPractica1\\ViewModels\\RegistrationViewModel.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T15:44:36.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "User.cs",
+              "DocumentMoniker": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\Models\\User.cs",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\Models\\User.cs",
+              "ToolTip": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\Models\\User.cs",
+              "RelativeToolTip": "UhebnaiPractica1\\Models\\User.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAA3wB8AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T15:24:33.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MainView.axaml.cs",
+              "DocumentMoniker": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\Views\\MainView.axaml.cs",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\Views\\MainView.axaml.cs",
+              "ToolTip": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\Views\\MainView.axaml.cs",
+              "RelativeToolTip": "UhebnaiPractica1\\Views\\MainView.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T15:22:27.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainView.axaml",
+              "DocumentMoniker": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\Views\\MainView.axaml",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\Views\\MainView.axaml",
+              "ToolTip": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\Views\\MainView.axaml",
+              "RelativeToolTip": "UhebnaiPractica1\\Views\\MainView.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-11T12:11:14.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MainWindow.axaml.cs",
+              "DocumentMoniker": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\Views\\MainWindow.axaml.cs",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\Views\\MainWindow.axaml.cs",
+              "ToolTip": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\Views\\MainWindow.axaml.cs",
+              "RelativeToolTip": "UhebnaiPractica1\\Views\\MainWindow.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T11:51:48.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "App.axaml.cs",
+              "DocumentMoniker": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\App.axaml.cs",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\App.axaml.cs",
+              "ToolTip": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\App.axaml.cs",
+              "RelativeToolTip": "UhebnaiPractica1\\App.axaml.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T11:47:15.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "UhebnaiPractica1\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAYwDwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T11:44:05.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "UhebnaiPractica1\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAQwCUAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T11:43:35.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MainWindowViewModel.cs",
+              "DocumentMoniker": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\ViewModels\\MainWindowViewModel.cs",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\ViewModels\\MainWindowViewModel.cs",
+              "ToolTip": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\ViewModels\\MainWindowViewModel.cs",
+              "RelativeToolTip": "UhebnaiPractica1\\ViewModels\\MainWindowViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T11:34:34.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MainWindow.axaml",
+              "DocumentMoniker": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\Views\\MainWindow.axaml",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\Views\\MainWindow.axaml",
+              "ToolTip": "E:\\UhebnaiPractica1\\UhebnaiPractica1\\UhebnaiPractica1\\Views\\MainWindow.axaml",
+              "RelativeToolTip": "UhebnaiPractica1\\Views\\MainWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-11T11:30:38.195Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

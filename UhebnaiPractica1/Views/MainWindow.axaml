@@ -1,0 +1,42 @@
+﻿
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="using:UhebnaiPractica1.ViewModels"
+        xmlns:views="using:UhebnaiPractica1.Views"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        x:Class="UhebnaiPractica1.Views.MainWindow"
+        x:DataType="vm:MainWindowViewModel"
+        d:DesignWidth="800"
+        d:DesignHeight="450"
+        Icon="/Assets/avalonia-logo.ico"
+        Title="UhebnaiPractica1">
+
+    <Design.DataContext>
+        <vm:MainWindowViewModel/>
+    </Design.DataContext>
+
+    <!-- Связь ViewModel → View -->
+    <Window.DataTemplates>
+
+        <DataTemplate DataType="vm:LoginViewModel">
+            <views:LoginView/>
+        </DataTemplate>
+
+        <DataTemplate DataType="vm:RegistrationViewModel">
+            <views:RegistrationView/>
+        </DataTemplate>
+
+        <DataTemplate DataType="vm:MainViewModel">
+            <views:MainView/>
+        </DataTemplate>
+
+    </Window.DataTemplates>
+
+    <!-- Отображение текущей страницы -->
+    <ContentControl Content="{Binding PageSwither}"/>
+
+</Window>
+
+
