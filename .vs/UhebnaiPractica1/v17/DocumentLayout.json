@@ -1,0 +1,438 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|c:\\users\\user\\downloads\\magazinavalonia-main\\magazinavalonia-main\\uhebnaipractica1\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|c:\\users\\user\\downloads\\magazinavalonia-main\\magazinavalonia-main\\uhebnaipractica1\\viewmodels\\companiesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\viewmodels\\companiesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|c:\\users\\user\\downloads\\magazinavalonia-main\\magazinavalonia-main\\uhebnaipractica1\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|c:\\users\\user\\downloads\\magazinavalonia-main\\magazinavalonia-main\\uhebnaipractica1\\models\\status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\models\\status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|c:\\users\\user\\downloads\\magazinavalonia-main\\magazinavalonia-main\\uhebnaipractica1\\models\\vendingmachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\models\\vendingmachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|c:\\users\\user\\downloads\\magazinavalonia-main\\magazinavalonia-main\\uhebnaipractica1\\views\\mainview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\views\\mainview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|c:\\users\\user\\downloads\\magazinavalonia-main\\magazinavalonia-main\\uhebnaipractica1\\views\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\views\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|c:\\users\\user\\downloads\\magazinavalonia-main\\magazinavalonia-main\\uhebnaipractica1\\viewmodels\\vendingmachinesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\viewmodels\\vendingmachinesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|c:\\users\\user\\downloads\\magazinavalonia-main\\magazinavalonia-main\\uhebnaipractica1\\views\\companiesview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\views\\companiesview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|c:\\users\\user\\downloads\\magazinavalonia-main\\magazinavalonia-main\\uhebnaipractica1\\views\\registrationview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\views\\registrationview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|c:\\users\\user\\downloads\\magazinavalonia-main\\magazinavalonia-main\\uhebnaipractica1\\views\\vendingmachinesview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\views\\vendingmachinesview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|c:\\users\\user\\downloads\\magazinavalonia-main\\magazinavalonia-main\\uhebnaipractica1\\viewmodels\\registrationviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\viewmodels\\registrationviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|c:\\users\\user\\downloads\\magazinavalonia-main\\magazinavalonia-main\\uhebnaipractica1\\views\\loginview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\views\\loginview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|c:\\users\\user\\downloads\\magazinavalonia-main\\magazinavalonia-main\\uhebnaipractica1\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|c:\\users\\user\\downloads\\magazinavalonia-main\\magazinavalonia-main\\uhebnaipractica1\\models\\company.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\models\\company.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|c:\\users\\user\\downloads\\magazinavalonia-main\\magazinavalonia-main\\uhebnaipractica1\\views\\companiesview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\views\\companiesview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|c:\\users\\user\\downloads\\magazinavalonia-main\\magazinavalonia-main\\uhebnaipractica1\\app.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\app.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|c:\\users\\user\\downloads\\magazinavalonia-main\\magazinavalonia-main\\uhebnaipractica1\\views\\vendingmachinesview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\views\\vendingmachinesview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|c:\\users\\user\\downloads\\magazinavalonia-main\\magazinavalonia-main\\uhebnaipractica1\\viewmodels\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\viewmodels\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|c:\\users\\user\\downloads\\magazinavalonia-main\\magazinavalonia-main\\uhebnaipractica1\\viewlocator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\viewlocator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|c:\\users\\user\\downloads\\magazinavalonia-main\\magazinavalonia-main\\uhebnaipractica1\\views\\mainview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\views\\mainview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|c:\\users\\user\\downloads\\magazinavalonia-main\\magazinavalonia-main\\uhebnaipractica1\\views\\loginview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\views\\loginview.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|c:\\users\\user\\downloads\\magazinavalonia-main\\magazinavalonia-main\\uhebnaipractica1\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|c:\\users\\user\\downloads\\magazinavalonia-main\\magazinavalonia-main\\uhebnaipractica1\\views\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\views\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|c:\\users\\user\\downloads\\magazinavalonia-main\\magazinavalonia-main\\uhebnaipractica1\\app.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61918511-3194-4D85-8D9A-5A39A9C7E078}|UhebnaiPractica1\\UhebnaiPractica1.csproj|solutionrelative:uhebnaipractica1\\app.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Status.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\Models\\Status.cs",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\Models\\Status.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\Models\\Status.cs",
+              "RelativeToolTip": "UhebnaiPractica1\\Models\\Status.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T14:14:04.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\Views\\MainWindow.axaml",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\Views\\MainWindow.axaml",
+              "ToolTip": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\Views\\MainWindow.axaml",
+              "RelativeToolTip": "UhebnaiPractica1\\Views\\MainWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-11T11:30:38.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainView.axaml",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\Views\\MainView.axaml",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\Views\\MainView.axaml",
+              "ToolTip": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\Views\\MainView.axaml",
+              "RelativeToolTip": "UhebnaiPractica1\\Views\\MainView.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-11T12:11:14.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "UhebnaiPractica1\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAADwv1AAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T11:44:05.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindowViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\ViewModels\\MainWindowViewModel.cs",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\ViewModels\\MainWindowViewModel.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\ViewModels\\MainWindowViewModel.cs",
+              "RelativeToolTip": "UhebnaiPractica1\\ViewModels\\MainWindowViewModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T11:34:34.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CompaniesViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\ViewModels\\CompaniesViewModel.cs",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\ViewModels\\CompaniesViewModel.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\ViewModels\\CompaniesViewModel.cs",
+              "RelativeToolTip": "UhebnaiPractica1\\ViewModels\\CompaniesViewModel.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAqwFEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T19:42:53.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "VendingMachinesViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\ViewModels\\VendingMachinesViewModel.cs",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\ViewModels\\VendingMachinesViewModel.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\ViewModels\\VendingMachinesViewModel.cs",
+              "RelativeToolTip": "UhebnaiPractica1\\ViewModels\\VendingMachinesViewModel.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAswI8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T16:15:33.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CompaniesView.axaml",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\Views\\CompaniesView.axaml",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\Views\\CompaniesView.axaml",
+              "ToolTip": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\Views\\CompaniesView.axaml",
+              "RelativeToolTip": "UhebnaiPractica1\\Views\\CompaniesView.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-11T19:44:05.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "VendingMachine.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\Models\\VendingMachine.cs",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\Models\\VendingMachine.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\Models\\VendingMachine.cs",
+              "RelativeToolTip": "UhebnaiPractica1\\Models\\VendingMachine.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAwGMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T16:36:19.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RegistrationView.axaml",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\Views\\RegistrationView.axaml",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\Views\\RegistrationView.axaml",
+              "ToolTip": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\Views\\RegistrationView.axaml",
+              "RelativeToolTip": "UhebnaiPractica1\\Views\\RegistrationView.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-12T11:32:45.061Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "VendingMachinesView.axaml",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\Views\\VendingMachinesView.axaml",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\Views\\VendingMachinesView.axaml",
+              "ToolTip": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\Views\\VendingMachinesView.axaml",
+              "RelativeToolTip": "UhebnaiPractica1\\Views\\VendingMachinesView.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-11T16:17:02.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RegistrationViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\ViewModels\\RegistrationViewModel.cs",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\ViewModels\\RegistrationViewModel.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\ViewModels\\RegistrationViewModel.cs",
+              "RelativeToolTip": "UhebnaiPractica1\\ViewModels\\RegistrationViewModel.cs",
+              "ViewState": "AgIAAMIAAAAAAAAAAAAswNUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T15:44:36.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "UhebnaiPractica1\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAswEQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T11:43:35.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LoginView.axaml",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\Views\\LoginView.axaml",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\Views\\LoginView.axaml",
+              "ToolTip": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\Views\\LoginView.axaml",
+              "RelativeToolTip": "UhebnaiPractica1\\Views\\LoginView.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-11T15:44:48.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ViewLocator.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\ViewLocator.cs",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\ViewLocator.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\ViewLocator.cs",
+              "RelativeToolTip": "UhebnaiPractica1\\ViewLocator.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAuwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T17:04:55.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "App.axaml",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\App.axaml",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\App.axaml",
+              "ToolTip": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\App.axaml",
+              "RelativeToolTip": "UhebnaiPractica1\\App.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-11T18:46:59.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Company.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\Models\\Company.cs",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\Models\\Company.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\Models\\Company.cs",
+              "RelativeToolTip": "UhebnaiPractica1\\Models\\Company.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T19:34:01.391Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CompaniesView.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\Views\\CompaniesView.axaml.cs",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\Views\\CompaniesView.axaml.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\Views\\CompaniesView.axaml.cs",
+              "RelativeToolTip": "UhebnaiPractica1\\Views\\CompaniesView.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T20:11:12.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "VendingMachinesView.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\Views\\VendingMachinesView.axaml.cs",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\Views\\VendingMachinesView.axaml.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\Views\\VendingMachinesView.axaml.cs",
+              "RelativeToolTip": "UhebnaiPractica1\\Views\\VendingMachinesView.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T17:01:00.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "LoginView.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\Views\\LoginView.axaml.cs",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\Views\\LoginView.axaml.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\Views\\LoginView.axaml.cs",
+              "RelativeToolTip": "UhebnaiPractica1\\Views\\LoginView.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T15:44:46.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ViewModelBase.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\ViewModels\\ViewModelBase.cs",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\ViewModels\\ViewModelBase.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\ViewModels\\ViewModelBase.cs",
+              "RelativeToolTip": "UhebnaiPractica1\\ViewModels\\ViewModelBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T15:44:42.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\Models\\User.cs",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\Models\\User.cs",
+              "RelativeToolTip": "UhebnaiPractica1\\Models\\User.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAYwB8AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T15:24:33.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MainView.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\Views\\MainView.axaml.cs",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\Views\\MainView.axaml.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\Views\\MainView.axaml.cs",
+              "RelativeToolTip": "UhebnaiPractica1\\Views\\MainView.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T15:22:27.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MainWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\Views\\MainWindow.axaml.cs",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\Views\\MainWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\Views\\MainWindow.axaml.cs",
+              "RelativeToolTip": "UhebnaiPractica1\\Views\\MainWindow.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T11:51:48.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "App.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\App.axaml.cs",
+              "RelativeDocumentMoniker": "UhebnaiPractica1\\App.axaml.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\MagazinAvalonia-main\\MagazinAvalonia-main\\UhebnaiPractica1\\App.axaml.cs",
+              "RelativeToolTip": "UhebnaiPractica1\\App.axaml.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T11:47:15.563Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

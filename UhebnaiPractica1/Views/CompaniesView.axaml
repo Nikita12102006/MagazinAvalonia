@@ -1,0 +1,111 @@
+﻿<UserControl
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:vm="using:UhebnaiPractica1.ViewModels"
+    x:Class="UhebnaiPractica1.Views.CompaniesView"
+    x:DataType="vm:CompaniesViewModel">
+
+<Grid Margin="20">
+
+<Grid.RowDefinitions>
+<RowDefinition Height="Auto"/>
+<RowDefinition Height="*"/>
+<RowDefinition Height="Auto"/>
+</Grid.RowDefinitions>
+
+<TextBlock Text="Список компаний"
+           FontSize="20"
+           FontWeight="Bold"/>
+
+<Border Grid.Row="0"
+        Margin="0,40,0,10"
+        Padding="10"
+        Background="#F8F8F8">
+
+<StackPanel Orientation="Horizontal" Spacing="10">
+
+<TextBlock Text="Показать"/>
+
+<ComboBox Width="70"
+          ItemsSource="{Binding PageSizes}"
+          SelectedItem="{Binding SelectedPageSize}"/>
+
+<TextBlock Text="записей"/>
+
+<TextBox Width="200"
+         Watermark="Фильтр по названию"
+         Text="{Binding FilterText}"/>
+
+<Button Content="+ Добавить"
+        Background="#3B8ED0"
+        Foreground="White"/>
+
+</StackPanel>
+
+</Border>
+
+<DataGrid Grid.Row="1"
+          ItemsSource="{Binding Companies}"
+          AutoGenerateColumns="False"
+          GridLinesVisibility="Horizontal"
+          RowHeight="35">
+
+<DataGrid.Columns>
+
+<DataGridTextColumn Header="Название"
+                    Width="200"
+                    Binding="{Binding Name}"/>
+
+<DataGridTextColumn Header="Адрес"
+                    Width="220"
+                    Binding="{Binding MachineLocation}"/>
+
+<DataGridTextColumn Header="Контакты"
+                    Width="180"
+                    Binding="{Binding MachineContact}"/>
+
+<DataGridTextColumn Header="В работе с"
+                    Width="120"
+                    Binding="{Binding MachineInstallDate}"/>
+
+<DataGridTemplateColumn Header="Действия" Width="120">
+
+<DataGridTemplateColumn.CellTemplate>
+
+<DataTemplate>
+
+<StackPanel Orientation="Horizontal" Spacing="5">
+
+<Button Content="✏"
+        Width="30"
+        Height="25"/>
+
+<!--<Button Content="🗑"
+        Width="30"
+        Height="25"
+        Foreground="Red"
+        Command="{Binding DataContext.DeleteCompanyCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+        CommandParameter="{Binding .}" />-->
+
+</StackPanel>
+
+</DataTemplate>
+
+</DataGridTemplateColumn.CellTemplate>
+
+</DataGridTemplateColumn>
+
+</DataGrid.Columns>
+
+</DataGrid>
+
+<Grid Grid.Row="2" Margin="0,10,0,0">
+
+<TextBlock Text="{Binding RecordsInfo}"
+           VerticalAlignment="Center"/>
+
+</Grid>
+
+</Grid>
+
+</UserControl>
